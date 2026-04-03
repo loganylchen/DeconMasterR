@@ -1,0 +1,11 @@
+# Ignore
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+src/*.o
+src/*.so
+src/*.dll
+.DS_Store
+inst/doc
